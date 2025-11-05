@@ -1,0 +1,403 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Panel Type="Vector.CANalyzer.Panels.PanelSerializer, Vector.CANalyzer.Panels.Serializer, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null">
+  <Object Type="Vector.CANalyzer.Panels.Runtime.Panel, Vector.CANalyzer.Panels.Common, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Panel" ControlName="Panel1">
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X4e6519c6e87a7e4c12e8ddbe8fb740083087" ControlName="Static Text 2">
+      <Property Name="Name">X4e6519c6e87a7e4c12e8ddbe8fb740083087</Property>
+      <Property Name="Size">23, 15</Property>
+      <Property Name="Location">477, 233</Property>
+      <Property Name="ForeColor">White</Property>
+      <Property Name="Text">km</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.AnalogGaugeControl, Vector.CANalyzer.Panels.AnalogGauge, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X63999e98eb6b8e4340e892ee0a53d264382d" ControlName="Analog Gauge 4">
+      <Property Name="Name">X63999e98eb6b8e4340e892ee0a53d264382d</Property>
+      <Property Name="Size">159, 116</Property>
+      <Property Name="Location">342, 325</Property>
+      <Property Name="ScaleMin">-40</Property>
+      <Property Name="ScaleMax">215</Property>
+      <Property Name="LowerRangeLimit">-40</Property>
+      <Property Name="UpperRangeLimit">80</Property>
+      <Property Name="MidColor">White</Property>
+      <Property Name="IsMinRange">False</Property>
+      <Property Name="ScaleAngle">180</Property>
+      <Property Name="BackgroundColor">Transparent</Property>
+      <Property Name="ArrowColor">White</Property>
+      <Property Name="CenterColor">White</Property>
+      <Property Name="LegendText">°C</Property>
+      <Property Name="LegendTextColor">White</Property>
+      <Property Name="LegendTextFont">Microsoft Sans Serif, 8.25pt</Property>
+      <Property Name="LegendColor">White</Property>
+      <Property Name="MainTicksNumber">5</Property>
+      <Property Name="TicksColor">White</Property>
+      <Property Name="CurrentPosition">-40</Property>
+      <Property Name="LengthMainTicks">10</Property>
+      <Property Name="IsFrame">False</Property>
+      <Property Name="IsMargin">False</Property>
+      <Property Name="ScaleMargin">0</Property>
+      <Property Name="SymbolConfiguration">8;16;OBD2;;;IntakeAirTemp;1;;;-1;;;Value;;;0</Property>
+      <Property Name="CriticalProps" Member="AAEAAAD/////AQAAAAAAAAAEAQAAAC9TeXN0ZW0uUmVmbGVjdGlvbi5NZW1iZXJJbmZvU2VyaWFsaXphdGlvbkhvbGRlcgcAAAAETmFtZQxBc3NlbWJseU5hbWUJQ2xhc3NOYW1lCVNpZ25hdHVyZQpTaWduYXR1cmUyCk1lbWJlclR5cGUQR2VuZXJpY0FyZ3VtZW50cwEBAQEBAAMIDVN5c3RlbS5UeXBlW10GAgAAAAUuY3RvcgYDAAAAXFZlY3Rvci5DQU5hbHl6ZXIuUGFuZWxzLkFuYWxvZ0dhdWdlLCBWZXJzaW9uPTE3LjMuOTEuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsBgQAAAA2VmVjdG9yLkNBTmFseXplci5QYW5lbHMuRGVzaWduLkdhdWdlQ3JpdGljYWxQcm9wZXJ0aWVzBgUAAAAyVm9pZCAuY3RvcihEb3VibGUsIERvdWJsZSwgRG91YmxlLCBEb3VibGUsIERvdWJsZSkGBgAAAFAuY3RvcihTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlKQEAAAAKCw==">
+        <Argument>-40</Argument>
+        <Argument>215</Argument>
+        <Argument>-40</Argument>
+        <Argument>-40</Argument>
+        <Argument>80</Argument>
+      </Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X31a799b6e36f4e4543e86d7ead01c9f1b4c4" ControlName="Static Text 3">
+      <Property Name="Name">X31a799b6e36f4e4543e86d7ead01c9f1b4c4</Property>
+      <Property Name="Size">77, 15</Property>
+      <Property Name="Location">379, 260</Property>
+      <Property Name="ForeColor">White</Property>
+      <Property Name="Text">현재 주행거리</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.LCDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xd2fb2216e502ce41e3e9e86e5045c77f67af" ControlName="LCD Control 2">
+      <Property Name="Name">Xd2fb2216e502ce41e3e9e86e5045c77f67af</Property>
+      <Property Name="Size">164, 50</Property>
+      <Property Name="Location">326, 204</Property>
+      <Property Name="ColorOff">Black</Property>
+      <Property Name="ColorOn">White</Property>
+      <Property Name="SymbolConfiguration">8;16;DISPLAY;;;TotalDistance;1;;;-1;;;Value;;;0</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.MeterControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xd9fd3958efce1e4e19e9dc3e2565c39be9e8" ControlName="Meter 1">
+      <Property Name="Name">Xd9fd3958efce1e4e19e9dc3e2565c39be9e8</Property>
+      <Property Name="Size">225, 180</Property>
+      <Property Name="Location">810, 302</Property>
+      <Property Name="SymbolConfiguration"></Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X3bc18761e474de4a13ea1d0e58214dbd491e" ControlName="Static Text 1">
+      <Property Name="Name">X3bc18761e474de4a13ea1d0e58214dbd491e</Property>
+      <Property Name="Size">30, 15</Property>
+      <Property Name="Location">405, 113</Property>
+      <Property Name="ForeColor">White</Property>
+      <Property Name="Text">연비</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.ProgressBarControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X449117d0ed634e487eeb3d9ed7bba8ea8e35" ControlName="Progress Bar 1">
+      <Property Name="Name">X449117d0ed634e487eeb3d9ed7bba8ea8e35</Property>
+      <Property Name="Size">190, 44</Property>
+      <Property Name="Location">326, 134</Property>
+      <Property Name="ValuePos">Bottom</Property>
+      <Property Name="ValueBackColor">Black</Property>
+      <Property Name="ValueForeColor">White</Property>
+      <Property Name="AlarmUpperLimit">50</Property>
+      <Property Name="Maximum">50</Property>
+      <Property Name="ValueSize">33, 12</Property>
+      <Property Name="OriginValue">0</Property>
+      <Property Name="SymbolConfiguration">8;16;DISPLAY;;;FuelEfficiency;1;;;-1;;;Value;;;0</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.AnalogGaugeControl, Vector.CANalyzer.Panels.AnalogGauge, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X55a2cfb3ebdf7e4ca4eb274e25d0ed5d4a9b" ControlName="Analog Gauge 8">
+      <Property Name="Name">X55a2cfb3ebdf7e4ca4eb274e25d0ed5d4a9b</Property>
+      <Property Name="Size">159, 116</Property>
+      <Property Name="Location">342, 475</Property>
+      <Property Name="ScaleMin">0</Property>
+      <Property Name="ScaleMax">65.535</Property>
+      <Property Name="LowerRangeLimit">9</Property>
+      <Property Name="UpperRangeLimit">15</Property>
+      <Property Name="MinColor">Red</Property>
+      <Property Name="MidColor">White</Property>
+      <Property Name="ScaleAngle">180</Property>
+      <Property Name="BackgroundColor">Transparent</Property>
+      <Property Name="ArrowColor">White</Property>
+      <Property Name="CenterColor">White</Property>
+      <Property Name="LegendText"></Property>
+      <Property Name="LegendTextColor">White</Property>
+      <Property Name="LegendTextFont">Microsoft Sans Serif, 8.25pt</Property>
+      <Property Name="LegendColor">White</Property>
+      <Property Name="MainTicksNumber">6</Property>
+      <Property Name="TicksColor">White</Property>
+      <Property Name="CurrentPosition">0</Property>
+      <Property Name="LengthMainTicks">10</Property>
+      <Property Name="IsFrame">False</Property>
+      <Property Name="IsMargin">False</Property>
+      <Property Name="ScaleMargin">0</Property>
+      <Property Name="SymbolConfiguration">8;16;OBD2;;;Voltage;2;;;-1;;;Value;;;0</Property>
+      <Property Name="CriticalProps" Member="AAEAAAD/////AQAAAAAAAAAEAQAAAC9TeXN0ZW0uUmVmbGVjdGlvbi5NZW1iZXJJbmZvU2VyaWFsaXphdGlvbkhvbGRlcgcAAAAETmFtZQxBc3NlbWJseU5hbWUJQ2xhc3NOYW1lCVNpZ25hdHVyZQpTaWduYXR1cmUyCk1lbWJlclR5cGUQR2VuZXJpY0FyZ3VtZW50cwEBAQEBAAMIDVN5c3RlbS5UeXBlW10GAgAAAAUuY3RvcgYDAAAAXFZlY3Rvci5DQU5hbHl6ZXIuUGFuZWxzLkFuYWxvZ0dhdWdlLCBWZXJzaW9uPTE3LjMuOTEuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsBgQAAAA2VmVjdG9yLkNBTmFseXplci5QYW5lbHMuRGVzaWduLkdhdWdlQ3JpdGljYWxQcm9wZXJ0aWVzBgUAAAAyVm9pZCAuY3RvcihEb3VibGUsIERvdWJsZSwgRG91YmxlLCBEb3VibGUsIERvdWJsZSkGBgAAAFAuY3RvcihTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlKQEAAAAKCw==">
+        <Argument>0</Argument>
+        <Argument>65.535</Argument>
+        <Argument>0</Argument>
+        <Argument>9</Argument>
+        <Argument>15</Argument>
+      </Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.GroupBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xf4a49668eacbfe4defe9080e628a05fb618d" ControlName="Group Box 6">
+      <Property Name="Name">Xf4a49668eacbfe4defe9080e628a05fb618d</Property>
+      <Property Name="Size">159, 121</Property>
+      <Property Name="Location">342, 470</Property>
+      <Property Name="BackColor">255, 38, 38, 38</Property>
+      <Property Name="ForeColor">White</Property>
+      <Property Name="Text">배터리 전압</Property>
+      <Property Name="TabIndex">7</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.AnalogGaugeControl, Vector.CANalyzer.Panels.AnalogGauge, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X15edce77eb366e471be93a3e737a14837d24" ControlName="Analog Gauge 7">
+      <Property Name="Name">X15edce77eb366e471be93a3e737a14837d24</Property>
+      <Property Name="Size">159, 116</Property>
+      <Property Name="Location">72, 475</Property>
+      <Property Name="ScaleMin">-40</Property>
+      <Property Name="ScaleMax">210</Property>
+      <Property Name="LowerRangeLimit">-40</Property>
+      <Property Name="UpperRangeLimit">130</Property>
+      <Property Name="MidColor">White</Property>
+      <Property Name="IsMinRange">False</Property>
+      <Property Name="ScaleAngle">180</Property>
+      <Property Name="BackgroundColor">Transparent</Property>
+      <Property Name="ArrowColor">White</Property>
+      <Property Name="CenterColor">White</Property>
+      <Property Name="LegendText">°C</Property>
+      <Property Name="LegendTextColor">White</Property>
+      <Property Name="LegendTextFont">Microsoft Sans Serif, 8.25pt</Property>
+      <Property Name="LegendColor">White</Property>
+      <Property Name="MainTicksNumber">5</Property>
+      <Property Name="TicksColor">White</Property>
+      <Property Name="CurrentPosition">-40</Property>
+      <Property Name="LengthMainTicks">10</Property>
+      <Property Name="IsFrame">False</Property>
+      <Property Name="IsMargin">False</Property>
+      <Property Name="ScaleMargin">0</Property>
+      <Property Name="SymbolConfiguration">8;16;OBD2;;;EngineOilTemp;1;;;-1;;;Value;;;0</Property>
+      <Property Name="CriticalProps" Member="AAEAAAD/////AQAAAAAAAAAEAQAAAC9TeXN0ZW0uUmVmbGVjdGlvbi5NZW1iZXJJbmZvU2VyaWFsaXphdGlvbkhvbGRlcgcAAAAETmFtZQxBc3NlbWJseU5hbWUJQ2xhc3NOYW1lCVNpZ25hdHVyZQpTaWduYXR1cmUyCk1lbWJlclR5cGUQR2VuZXJpY0FyZ3VtZW50cwEBAQEBAAMIDVN5c3RlbS5UeXBlW10GAgAAAAUuY3RvcgYDAAAAXFZlY3Rvci5DQU5hbHl6ZXIuUGFuZWxzLkFuYWxvZ0dhdWdlLCBWZXJzaW9uPTE3LjMuOTEuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsBgQAAAA2VmVjdG9yLkNBTmFseXplci5QYW5lbHMuRGVzaWduLkdhdWdlQ3JpdGljYWxQcm9wZXJ0aWVzBgUAAAAyVm9pZCAuY3RvcihEb3VibGUsIERvdWJsZSwgRG91YmxlLCBEb3VibGUsIERvdWJsZSkGBgAAAFAuY3RvcihTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlKQEAAAAKCw==">
+        <Argument>-40</Argument>
+        <Argument>210</Argument>
+        <Argument>-40</Argument>
+        <Argument>-40</Argument>
+        <Argument>130</Argument>
+      </Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.GroupBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X9fcd848eec8e4e435ae88b4e892544359f14" ControlName="Group Box 5">
+      <Property Name="Name">X9fcd848eec8e4e435ae88b4e892544359f14</Property>
+      <Property Name="Size">159, 121</Property>
+      <Property Name="Location">72, 470</Property>
+      <Property Name="BackColor">255, 38, 38, 38</Property>
+      <Property Name="ForeColor">White</Property>
+      <Property Name="Text">엔진 오일 온도</Property>
+      <Property Name="TabIndex">6</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.AnalogGaugeControl, Vector.CANalyzer.Panels.AnalogGauge, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X121e25c2e9945e49ebe9ec1e7a3b74824a88" ControlName="Analog Gauge 6">
+      <Property Name="Name">X121e25c2e9945e49ebe9ec1e7a3b74824a88</Property>
+      <Property Name="Size">159, 116</Property>
+      <Property Name="Location">600, 475</Property>
+      <Property Name="ScaleMin">0</Property>
+      <Property Name="ScaleMax">100</Property>
+      <Property Name="LowerRangeLimit">0</Property>
+      <Property Name="UpperRangeLimit">100</Property>
+      <Property Name="MidColor">White</Property>
+      <Property Name="ScaleAngle">180</Property>
+      <Property Name="BackgroundColor">Transparent</Property>
+      <Property Name="ArrowColor">White</Property>
+      <Property Name="CenterColor">White</Property>
+      <Property Name="LegendText">%</Property>
+      <Property Name="LegendTextColor">White</Property>
+      <Property Name="LegendTextFont">Microsoft Sans Serif, 8.25pt</Property>
+      <Property Name="LegendColor">White</Property>
+      <Property Name="MainTicksNumber">5</Property>
+      <Property Name="TicksColor">White</Property>
+      <Property Name="CurrentPosition">0</Property>
+      <Property Name="LengthMainTicks">10</Property>
+      <Property Name="IsFrame">False</Property>
+      <Property Name="IsMargin">False</Property>
+      <Property Name="ScaleMargin">0</Property>
+      <Property Name="SymbolConfiguration">8;16;OBD2;;;EngineLoad;1;;;-1;;;Value;;;0</Property>
+      <Property Name="CriticalProps" Member="AAEAAAD/////AQAAAAAAAAAEAQAAAC9TeXN0ZW0uUmVmbGVjdGlvbi5NZW1iZXJJbmZvU2VyaWFsaXphdGlvbkhvbGRlcgcAAAAETmFtZQxBc3NlbWJseU5hbWUJQ2xhc3NOYW1lCVNpZ25hdHVyZQpTaWduYXR1cmUyCk1lbWJlclR5cGUQR2VuZXJpY0FyZ3VtZW50cwEBAQEBAAMIDVN5c3RlbS5UeXBlW10GAgAAAAUuY3RvcgYDAAAAXFZlY3Rvci5DQU5hbHl6ZXIuUGFuZWxzLkFuYWxvZ0dhdWdlLCBWZXJzaW9uPTE3LjMuOTEuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsBgQAAAA2VmVjdG9yLkNBTmFseXplci5QYW5lbHMuRGVzaWduLkdhdWdlQ3JpdGljYWxQcm9wZXJ0aWVzBgUAAAAyVm9pZCAuY3RvcihEb3VibGUsIERvdWJsZSwgRG91YmxlLCBEb3VibGUsIERvdWJsZSkGBgAAAFAuY3RvcihTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlKQEAAAAKCw==">
+        <Argument>0</Argument>
+        <Argument>100</Argument>
+        <Argument>0</Argument>
+        <Argument>0</Argument>
+        <Argument>100</Argument>
+      </Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.GroupBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X93366e39e88e1e467ae81feede6577044335" ControlName="Group Box 4">
+      <Property Name="Name">X93366e39e88e1e467ae81feede6577044335</Property>
+      <Property Name="Size">159, 121</Property>
+      <Property Name="Location">600, 470</Property>
+      <Property Name="BackColor">255, 38, 38, 38</Property>
+      <Property Name="ForeColor">White</Property>
+      <Property Name="Text">엔진 부하</Property>
+      <Property Name="TabIndex">5</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.AnalogGaugeControl, Vector.CANalyzer.Panels.AnalogGauge, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xef613d9de37f4e4f1aea264e0894818b8bca" ControlName="Analog Gauge 5">
+      <Property Name="Name">Xef613d9de37f4e4f1aea264e0894818b8bca</Property>
+      <Property Name="Size">159, 116</Property>
+      <Property Name="Location">600, 325</Property>
+      <Property Name="ScaleMin">0</Property>
+      <Property Name="ScaleMax">255</Property>
+      <Property Name="LowerRangeLimit">0</Property>
+      <Property Name="UpperRangeLimit">255</Property>
+      <Property Name="MidColor">White</Property>
+      <Property Name="IsMinRange">False</Property>
+      <Property Name="ScaleAngle">180</Property>
+      <Property Name="BackgroundColor">Transparent</Property>
+      <Property Name="ArrowColor">White</Property>
+      <Property Name="CenterColor">White</Property>
+      <Property Name="LegendText">kPa</Property>
+      <Property Name="LegendTextColor">White</Property>
+      <Property Name="LegendTextFont">Microsoft Sans Serif, 8.25pt</Property>
+      <Property Name="LegendColor">White</Property>
+      <Property Name="MainTicksNumber">5</Property>
+      <Property Name="TicksColor">White</Property>
+      <Property Name="CurrentPosition">0</Property>
+      <Property Name="LengthMainTicks">10</Property>
+      <Property Name="IsFrame">False</Property>
+      <Property Name="IsMargin">False</Property>
+      <Property Name="ScaleMargin">0</Property>
+      <Property Name="SymbolConfiguration">8;16;OBD2;;;ManifoldPressure;1;;;-1;;;Value;;;0</Property>
+      <Property Name="CriticalProps" Member="AAEAAAD/////AQAAAAAAAAAEAQAAAC9TeXN0ZW0uUmVmbGVjdGlvbi5NZW1iZXJJbmZvU2VyaWFsaXphdGlvbkhvbGRlcgcAAAAETmFtZQxBc3NlbWJseU5hbWUJQ2xhc3NOYW1lCVNpZ25hdHVyZQpTaWduYXR1cmUyCk1lbWJlclR5cGUQR2VuZXJpY0FyZ3VtZW50cwEBAQEBAAMIDVN5c3RlbS5UeXBlW10GAgAAAAUuY3RvcgYDAAAAXFZlY3Rvci5DQU5hbHl6ZXIuUGFuZWxzLkFuYWxvZ0dhdWdlLCBWZXJzaW9uPTE3LjMuOTEuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsBgQAAAA2VmVjdG9yLkNBTmFseXplci5QYW5lbHMuRGVzaWduLkdhdWdlQ3JpdGljYWxQcm9wZXJ0aWVzBgUAAAAyVm9pZCAuY3RvcihEb3VibGUsIERvdWJsZSwgRG91YmxlLCBEb3VibGUsIERvdWJsZSkGBgAAAFAuY3RvcihTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlKQEAAAAKCw==">
+        <Argument>0</Argument>
+        <Argument>255</Argument>
+        <Argument>0</Argument>
+        <Argument>0</Argument>
+        <Argument>255</Argument>
+      </Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.GroupBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xa6e83029e1c9be44a2ebceee4226f267c2b4" ControlName="Group Box 3">
+      <Property Name="Name">Xa6e83029e1c9be44a2ebceee4226f267c2b4</Property>
+      <Property Name="Size">159, 121</Property>
+      <Property Name="Location">600, 320</Property>
+      <Property Name="BackColor">255, 38, 38, 38</Property>
+      <Property Name="ForeColor">White</Property>
+      <Property Name="Text">흡기 압력</Property>
+      <Property Name="TabIndex">4</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.GroupBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xa0b066f3eaa0be4bc8e9489ee6869bbc5a8b" ControlName="Group Box 2">
+      <Property Name="Name">Xa0b066f3eaa0be4bc8e9489ee6869bbc5a8b</Property>
+      <Property Name="Size">159, 121</Property>
+      <Property Name="Location">342, 320</Property>
+      <Property Name="BackColor">255, 38, 38, 38</Property>
+      <Property Name="ForeColor">White</Property>
+      <Property Name="Text">흡기 온도</Property>
+      <Property Name="TabIndex">3</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.AnalogGaugeControl, Vector.CANalyzer.Panels.AnalogGauge, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X6025c8c9e25abe41b2e83e1eec9333ffea33" ControlName="Analog Gauge 3">
+      <Property Name="Name">X6025c8c9e25abe41b2e83e1eec9333ffea33</Property>
+      <Property Name="Size">159, 116</Property>
+      <Property Name="Location">72, 325</Property>
+      <Property Name="ScaleMin">-40</Property>
+      <Property Name="ScaleMax">215</Property>
+      <Property Name="LowerRangeLimit">-40</Property>
+      <Property Name="UpperRangeLimit">110</Property>
+      <Property Name="MidColor">White</Property>
+      <Property Name="IsMinRange">False</Property>
+      <Property Name="ScaleAngle">180</Property>
+      <Property Name="BackgroundColor">Transparent</Property>
+      <Property Name="ArrowColor">White</Property>
+      <Property Name="CenterColor">White</Property>
+      <Property Name="LegendText">°C</Property>
+      <Property Name="LegendTextColor">White</Property>
+      <Property Name="LegendTextFont">Microsoft Sans Serif, 8.25pt</Property>
+      <Property Name="LegendColor">White</Property>
+      <Property Name="MainTicksNumber">5</Property>
+      <Property Name="TicksColor">White</Property>
+      <Property Name="CurrentPosition">-40</Property>
+      <Property Name="LengthMainTicks">10</Property>
+      <Property Name="IsFrame">False</Property>
+      <Property Name="IsMargin">False</Property>
+      <Property Name="ScaleMargin">0</Property>
+      <Property Name="SymbolConfiguration">8;16;OBD2;;;CoolantTemp;1;;;-1;;;Value;;;0</Property>
+      <Property Name="CriticalProps" Member="AAEAAAD/////AQAAAAAAAAAEAQAAAC9TeXN0ZW0uUmVmbGVjdGlvbi5NZW1iZXJJbmZvU2VyaWFsaXphdGlvbkhvbGRlcgcAAAAETmFtZQxBc3NlbWJseU5hbWUJQ2xhc3NOYW1lCVNpZ25hdHVyZQpTaWduYXR1cmUyCk1lbWJlclR5cGUQR2VuZXJpY0FyZ3VtZW50cwEBAQEBAAMIDVN5c3RlbS5UeXBlW10GAgAAAAUuY3RvcgYDAAAAXFZlY3Rvci5DQU5hbHl6ZXIuUGFuZWxzLkFuYWxvZ0dhdWdlLCBWZXJzaW9uPTE3LjMuOTEuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsBgQAAAA2VmVjdG9yLkNBTmFseXplci5QYW5lbHMuRGVzaWduLkdhdWdlQ3JpdGljYWxQcm9wZXJ0aWVzBgUAAAAyVm9pZCAuY3RvcihEb3VibGUsIERvdWJsZSwgRG91YmxlLCBEb3VibGUsIERvdWJsZSkGBgAAAFAuY3RvcihTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlKQEAAAAKCw==">
+        <Argument>-40</Argument>
+        <Argument>215</Argument>
+        <Argument>-40</Argument>
+        <Argument>-40</Argument>
+        <Argument>110</Argument>
+      </Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.AnalogGaugeControl, Vector.CANalyzer.Panels.AnalogGauge, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X9e552631e31d0e445ee8dc8e09eb9a9a12d5" ControlName="Analog Gauge 2">
+      <Property Name="Name">X9e552631e31d0e445ee8dc8e09eb9a9a12d5</Property>
+      <Property Name="Size">225, 180</Property>
+      <Property Name="Location">534, 11</Property>
+      <Property Name="ScaleMin">0</Property>
+      <Property Name="ScaleMax">9</Property>
+      <Property Name="LowerRangeLimit">6</Property>
+      <Property Name="UpperRangeLimit">6</Property>
+      <Property Name="MinColor">White</Property>
+      <Property Name="IsMidRange">False</Property>
+      <Property Name="ScaleAngle">270</Property>
+      <Property Name="BorderStyle">FixedSingle</Property>
+      <Property Name="BackgroundColor">Transparent</Property>
+      <Property Name="ArrowColor">Red</Property>
+      <Property Name="CenterColor">DarkRed</Property>
+      <Property Name="LegendText">x1000 rpm</Property>
+      <Property Name="LegendTextColor">White</Property>
+      <Property Name="LegendTextFont">Microsoft Sans Serif, 8.25pt</Property>
+      <Property Name="LegendColor">White</Property>
+      <Property Name="IsTicksAdjustment">False</Property>
+      <Property Name="MainTicksNumber">9</Property>
+      <Property Name="TicksColor">White</Property>
+      <Property Name="CurrentPosition">0</Property>
+      <Property Name="LengthMainTicks">10</Property>
+      <Property Name="IsFrame">False</Property>
+      <Property Name="IsMargin">False</Property>
+      <Property Name="ScaleMargin">0</Property>
+      <Property Name="SymbolConfiguration">8;16;DISPLAY;;;EngineSpeedDisplay;2;;;-1;;;Value;;;0</Property>
+      <Property Name="CriticalProps" Member="AAEAAAD/////AQAAAAAAAAAEAQAAAC9TeXN0ZW0uUmVmbGVjdGlvbi5NZW1iZXJJbmZvU2VyaWFsaXphdGlvbkhvbGRlcgcAAAAETmFtZQxBc3NlbWJseU5hbWUJQ2xhc3NOYW1lCVNpZ25hdHVyZQpTaWduYXR1cmUyCk1lbWJlclR5cGUQR2VuZXJpY0FyZ3VtZW50cwEBAQEBAAMIDVN5c3RlbS5UeXBlW10GAgAAAAUuY3RvcgYDAAAAXFZlY3Rvci5DQU5hbHl6ZXIuUGFuZWxzLkFuYWxvZ0dhdWdlLCBWZXJzaW9uPTE3LjMuOTEuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsBgQAAAA2VmVjdG9yLkNBTmFseXplci5QYW5lbHMuRGVzaWduLkdhdWdlQ3JpdGljYWxQcm9wZXJ0aWVzBgUAAAAyVm9pZCAuY3RvcihEb3VibGUsIERvdWJsZSwgRG91YmxlLCBEb3VibGUsIERvdWJsZSkGBgAAAFAuY3RvcihTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlKQEAAAAKCw==">
+        <Argument>0</Argument>
+        <Argument>9</Argument>
+        <Argument>0</Argument>
+        <Argument>6</Argument>
+        <Argument>6</Argument>
+      </Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.AnalogGaugeControl, Vector.CANalyzer.Panels.AnalogGauge, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xcd631253ef1e6e4cb3ea144e30700c147265" ControlName="Analog Gauge 1">
+      <Property Name="Name">Xcd631253ef1e6e4cb3ea144e30700c147265</Property>
+      <Property Name="Size">225, 180</Property>
+      <Property Name="Location">72, 11</Property>
+      <Property Name="ScaleMin">0</Property>
+      <Property Name="ScaleMax">255</Property>
+      <Property Name="LowerRangeLimit">0</Property>
+      <Property Name="UpperRangeLimit">180</Property>
+      <Property Name="MidColor">White</Property>
+      <Property Name="IsMinRange">False</Property>
+      <Property Name="IsMaxRange">False</Property>
+      <Property Name="ScaleAngle">270</Property>
+      <Property Name="BorderStyle">FixedSingle</Property>
+      <Property Name="BackgroundColor">Transparent</Property>
+      <Property Name="ArrowColor">Red</Property>
+      <Property Name="CenterColor">DarkRed</Property>
+      <Property Name="LegendText">km/h</Property>
+      <Property Name="LegendTextColor">White</Property>
+      <Property Name="LegendTextFont">Microsoft Sans Serif, 8.25pt</Property>
+      <Property Name="LegendColor">White</Property>
+      <Property Name="MainTicksNumber">12</Property>
+      <Property Name="TicksColor">White</Property>
+      <Property Name="CurrentPosition">0</Property>
+      <Property Name="LengthMainTicks">10</Property>
+      <Property Name="IsFrame">False</Property>
+      <Property Name="IsMargin">False</Property>
+      <Property Name="ScaleMargin">0</Property>
+      <Property Name="SymbolConfiguration">8;16;OBD2;;;VehicleSpeed;1;;;-1;;;Value;;;0</Property>
+      <Property Name="CriticalProps" Member="AAEAAAD/////AQAAAAAAAAAEAQAAAC9TeXN0ZW0uUmVmbGVjdGlvbi5NZW1iZXJJbmZvU2VyaWFsaXphdGlvbkhvbGRlcgcAAAAETmFtZQxBc3NlbWJseU5hbWUJQ2xhc3NOYW1lCVNpZ25hdHVyZQpTaWduYXR1cmUyCk1lbWJlclR5cGUQR2VuZXJpY0FyZ3VtZW50cwEBAQEBAAMIDVN5c3RlbS5UeXBlW10GAgAAAAUuY3RvcgYDAAAAXFZlY3Rvci5DQU5hbHl6ZXIuUGFuZWxzLkFuYWxvZ0dhdWdlLCBWZXJzaW9uPTE3LjMuOTEuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsBgQAAAA2VmVjdG9yLkNBTmFseXplci5QYW5lbHMuRGVzaWduLkdhdWdlQ3JpdGljYWxQcm9wZXJ0aWVzBgUAAAAyVm9pZCAuY3RvcihEb3VibGUsIERvdWJsZSwgRG91YmxlLCBEb3VibGUsIERvdWJsZSkGBgAAAFAuY3RvcihTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlLCBTeXN0ZW0uRG91YmxlKQEAAAAKCw==">
+        <Argument>0</Argument>
+        <Argument>255</Argument>
+        <Argument>0</Argument>
+        <Argument>0</Argument>
+        <Argument>180</Argument>
+      </Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.ButtonControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X71e583eee7866e4bf2e8e57e4c566c1828a6" ControlName="Button 1">
+      <Property Name="Name">X71e583eee7866e4bf2e8e57e4c566c1828a6</Property>
+      <Property Name="Size">98, 38</Property>
+      <Property Name="Location">371, 47</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+      <Property Name="BackColor">255, 171, 169, 158</Property>
+      <Property Name="TabIndex">1</Property>
+      <Property Name="ForeColor">White</Property>
+      <Property Name="Text">Monitoring</Property>
+      <Property Name="SymbolConfiguration">8;16;DISPLAY;;;ButtonStart;1;;;-1;;;Value;;;0</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.GroupBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X7ce62da6ed51ce48b8ea322e4f4df260d90d" ControlName="Group Box 1">
+      <Property Name="Name">X7ce62da6ed51ce48b8ea322e4f4df260d90d</Property>
+      <Property Name="Size">159, 121</Property>
+      <Property Name="Location">72, 320</Property>
+      <Property Name="BackColor">255, 38, 38, 38</Property>
+      <Property Name="ForeColor">White</Property>
+      <Property Name="Text">냉각수 온도</Property>
+      <Property Name="TabIndex">2</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+    </Object>
+    <Property Name="Name">Panel</Property>
+    <Property Name="Size">817, 613</Property>
+    <Property Name="Location">0, 0</Property>
+    <Property Name="BackColor">Black</Property>
+  </Object>
+</Panel>
